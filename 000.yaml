@@ -287,8 +287,6 @@ rules:
     - DOMAIN-KEYWORD,bigo,BIGO解析
     - DOMAIN-KEYWORD,cubetecn,BIGO下载
     - DOMAIN-KEYWORD,cubetvgame,BIGO下载
-    - IP-CIDR,169.136.0.0/16,BIGO下载
-    - IP-CIDR,202.63.0.0/16,BIGO下载
     - IP-ASN,10122,BIGO下载
     - RULE-SET,AI,AI平台
     - RULE-SET,BiliBili,哔哩哔哩
