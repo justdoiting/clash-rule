@@ -267,6 +267,7 @@ rules:
     - IP-CIDR,169.136.167.0/24,BIGO下载
     - IP-CIDR,169.136.169.0/24,BIGO下载
     - IP-CIDR,202.63.39.0/24,BIGO下载
+    - IP-ASN,10122,BIGO解析
     - RULE-SET,AI,AI平台
     - RULE-SET,YouTube,YouTube
     - RULE-SET,Telegram,电报消息
