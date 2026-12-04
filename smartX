@@ -257,11 +257,16 @@ rules:
     - RULE-SET,Lan,DIRECT,no-resolve
     - DOMAIN,h.huajiao.com,风控尝试
     - DOMAIN-KEYWORD,sooplive,SOOP选择
-    - IP-SUFFIX,164.90.67.6/24,BIGO解析
-    - IP-SUFFIX,164.90.64.60/24,BIGO解析
+    - IP-CIDR,164.90.64.0/18,BIGO解析
     - DOMAIN-KEYWORD,bigo,BIGO解析
     - DOMAIN-KEYWORD,cubetecn,BIGO下载
     - DOMAIN-KEYWORD,cubetvgame,BIGO下载
+    - IP-CIDR,169.136.80.0/24,BIGO下载
+    - IP-CIDR,169.136.119.0/24,BIGO下载
+    - IP-CIDR,169.136.121.0/24,BIGO下载
+    - IP-CIDR,169.136.167.0/24,BIGO下载
+    - IP-CIDR,169.136.169.0/24,BIGO下载
+    - IP-CIDR,202.63.39.0/24,BIGO下载
     - RULE-SET,AI,AI平台
     - RULE-SET,YouTube,YouTube
     - RULE-SET,Telegram,电报消息
