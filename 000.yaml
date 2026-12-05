@@ -280,14 +280,21 @@ rules:
     - RULE-SET,Lan,DIRECT,no-resolve
     - DOMAIN,h.huajiao.com,所有智选
     - IP-CIDR,164.90.64.0/18,BIGO解析
+    - DOMAIN-KEYWORD,bigo,BIGO解析
     - DOMAIN-KEYWORD,stripchat,ST下载
     - DOMAIN-KEYWORD,doppiocdn,ST下载
     - DOMAIN-KEYWORD,sooplive,SOOP选择
     - RULE-SET,Other,杂七杂八
-    - DOMAIN-KEYWORD,bigo,BIGO解析
     - DOMAIN-KEYWORD,cubetecn,BIGO下载
-    - DOMAIN-KEYWORD,cubetvgame,BIGO下载
-    - IP-ASN,10122,BIGO下载
+    - DOMAIN-KEYWORD,cubetvgame,BIGO下载    
+    - IP-CIDR,169.136.80.0/24,BIGO下载
+    - IP-CIDR,169.136.85.0/24,BIGO下载
+    - IP-CIDR,169.136.119.0/24,BIGO下载
+    - IP-CIDR,169.136.121.0/24,BIGO下载
+    - IP-CIDR,169.136.167.0/24,BIGO下载
+    - IP-CIDR,169.136.169.0/24,BIGO下载
+    - IP-CIDR,202.63.39.0/24,BIGO下载
+    - IP-ASN,10122,BIGO解析
     - RULE-SET,AI,AI平台
     - RULE-SET,BiliBili,哔哩哔哩
     - RULE-SET,YouTube,YouTube
