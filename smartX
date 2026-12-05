@@ -8,7 +8,7 @@ find-process-mode: strict
 
 dns:
   enable: true
-  ipv6: false
+  ipv6: true
   prefer-h3: true
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
@@ -262,7 +262,6 @@ rules:
     - DOMAIN-KEYWORD,cubetecn,BIGO下载
     - DOMAIN-KEYWORD,cubetvgame,BIGO下载
     - IP-CIDR,169.136.80.0/24,BIGO下载
-    - IP-CIDR,169.136.85.0/24,BIGO下载
     - IP-CIDR,169.136.119.0/24,BIGO下载
     - IP-CIDR,169.136.121.0/24,BIGO下载
     - IP-CIDR,169.136.167.0/24,BIGO下载
