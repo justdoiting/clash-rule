@@ -167,8 +167,7 @@ proxy-groups:
       timeout: 1500
       lazy: true
       strategy: round-robin
-      expected-status: 200
-      empty-fallback: REJECT-DROP
+      expected-status: 204
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bypass.png
 
 guize: &guize
