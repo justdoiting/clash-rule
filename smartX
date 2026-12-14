@@ -15,7 +15,7 @@ dns:
   fake-ip-filter: ['+.lan', '+.local', 'rule-set:CNSITE']
   listen: 0.0.0.0:1053
   default-nameserver: [119.29.29.29, 223.5.5.5]
-  nameserver: [119.29.29.29, 52.80.66.66, 1.2.4.8]
+  nameserver: [119.29.29.29, 52.80.66.66, 223.5.5.5, 180.76.76.76, 1.2.4.8]
   nameserver-policy:
     'rule-set:CNPro': [119.29.29.29, 180.184.2.2, 101.226.4.6]
     'rule-set:Proxy': [1.1.1.1, 8.8.8.8, 64.6.64.6, 94.140.14.140]
