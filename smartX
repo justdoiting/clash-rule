@@ -38,7 +38,7 @@ profile:
  
 zhixuan: &zhixuan 
    type: smart
-   url: https://www.google.com/generate_204
+   url: https://g.cn/generate_204
    include-all: true
    interval: 600
    prefer-asn: true
@@ -162,7 +162,7 @@ proxy-groups:
     - name: 风控尝试
       type: load-balance
       include-all: true
-      url: https://www.bigo.tv
+      url: https://cp.cloudflare.com/generate_204
       interval: 333
       timeout: 1500
       lazy: true
@@ -257,17 +257,13 @@ rules:
     - RULE-SET,Lan,DIRECT,no-resolve
     - DOMAIN,h.huajiao.com,风控尝试
     - DOMAIN-KEYWORD,sooplive,SOOP选择
-    - IP-CIDR,164.90.64.0/18,BIGO解析
     - DOMAIN-KEYWORD,bigo,BIGO解析
+    - IP-CIDR,164.90.64.0/18,BIGO解析
+    - AND,((PROCESS-NAME,bigo-live-recorder.exe),(DOMAIN-KEYWORD,bigo)),BIGO解析
+    - AND,((PROCESS-NAME,bigo-live-recorder.exe),(IP-CIDR,164.90.64.0/18)),BIGO解析
     - DOMAIN-KEYWORD,cubetecn,BIGO下载
     - DOMAIN-KEYWORD,cubetvgame,BIGO下载
-    - IP-CIDR,169.136.80.0/24,BIGO下载
-    - IP-CIDR,169.136.119.0/24,BIGO下载
-    - IP-CIDR,169.136.121.0/24,BIGO下载
-    - IP-CIDR,169.136.167.0/24,BIGO下载
-    - IP-CIDR,169.136.169.0/24,BIGO下载
-    - IP-CIDR,202.63.39.0/24,BIGO下载
-    - IP-ASN,10122,BIGO解析
+    - PROCESS-NAME,bigo-live-recorder.exe,BIGO下载
     - RULE-SET,AI,AI平台
     - RULE-SET,YouTube,YouTube
     - RULE-SET,Telegram,电报消息
