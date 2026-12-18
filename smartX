@@ -41,6 +41,9 @@ zhixuan: &zhixuan
    url: https://g.cn/generate_204
    include-all: true
    interval: 600
+   prefer-udp: true
+   prefer-ipv6: true
+   penalize-unstable: true
    prefer-asn: true
    lazy: true
    empty-fallback: REJECT-DROP
@@ -161,13 +164,17 @@ proxy-groups:
 
     - name: 风控尝试
       type: load-balance
+      strategy: round-robin
       include-all: true
       url: https://cp.cloudflare.com/generate_204
+      expected-status: 204
       interval: 333
       timeout: 1500
+      prefer-udp: true
+      prefer-ipv6: true
+      penalize-unstable: true
+      prefer-asn: true
       lazy: true
-      strategy: round-robin
-      expected-status: 204
       icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bypass.png
 
 guize: &guize
