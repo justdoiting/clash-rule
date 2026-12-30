@@ -263,12 +263,15 @@ rules:
     - RULE-SET,Lan,DIRECT,no-resolve
     - DOMAIN,h.huajiao.com,风控尝试
     - DOMAIN-KEYWORD,sooplive,SOOP选择
-    - AND,((PROCESS-NAME,bigo-live-recorder.exe),(IP-CIDR,169.136.64.0/18)),BIGO解析
-    - AND,((PROCESS-NAME,bigo-live-recorder.exe),(IP-CIDR,164.90.64.0/18)),BIGO解析
-    - AND,((PROCESS-NAME,bigo-live-recorder.exe),(DOMAIN-KEYWORD,bigo)),BIGO解析   
+    - IP-CIDR,164.90.64.0/24,BIGO解析,no-resolve
+    - IP-CIDR,164.90.67.0/24,BIGO解析,no-resolve
+    - IP-CIDR,169.136.92.0/24,BIGO解析,no-resolve
+    - IP-CIDR,169.136.94.0/24,BIGO解析,no-resolve
+    - IP-CIDR,169.136.98.0/24,BIGO解析,no-resolve
+    #- AND,((PROCESS-NAME,bigo-live-recorder.exe),(IP-CIDR,169.136.64.0/18)),BIGO解析
+    #- AND,((PROCESS-NAME,bigo-live-recorder.exe),(IP-CIDR,164.90.64.0/18)),BIGO解析
+    #- AND,((PROCESS-NAME,bigo-live-recorder.exe),(DOMAIN-KEYWORD,bigo)),BIGO解析   
     - DOMAIN-KEYWORD,bigo,BIGO解析
-    - IP-CIDR,169.136.64.0/18,BIGO解析
-    - IP-CIDR,164.90.64.0/18,BIGO解析
     - DOMAIN-KEYWORD,cubetecn,BIGO下载
     - DOMAIN-KEYWORD,cubetvgame,BIGO下载
     - PROCESS-NAME,bigo-live-recorder.exe,BIGO下载
